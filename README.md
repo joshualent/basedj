@@ -23,9 +23,11 @@ basedj is a batteries-included Django starter project with everything you need t
 * [License](#license)
 
 ## 📖 Getting Started
-After cloning the repo, setup environment variables (and change the `SECRET_KEY`)
-```
+After cloning the repo, setup your environment variables 
+
+```bash
 cp .env.example .env
+# add your variables to .env
 
 ```
 
@@ -90,6 +92,12 @@ $ docker compose exec web python manage.py createsuperuser
 - `django-allauth` supports [social authentication](https://django-allauth.readthedocs.io/en/latest/socialaccount/index.html) if you need that.
 
 Will Vincent covers all of these steps in tutorials and premium courses over at [LearnDjango.com](https://learndjango.com).
+
+## Vendored packages
+- [Bootstrap 5.3.8](https://getbootstrap.com/docs/5.3/getting-started/introduction/)
+- [htmx 2.0.8](https://htmx.org/docs/)
+- [alpine.js 3.15.8](https://alpinejs.dev/start-here)
+- [alpine-ajax 0.12.7](https://alpine-ajax.js.org/reference/)
 
 ## ⭐️ Support
 
