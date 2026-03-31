@@ -94,7 +94,8 @@ $ docker compose exec web python manage.py createsuperuser
 Will Vincent covers all of these steps in tutorials and premium courses over at [LearnDjango.com](https://learndjango.com).
 
 ## Vendored packages
-- [Bootstrap 5.3.8](https://getbootstrap.com/docs/5.3/getting-started/introduction/)
+
+- [Bulma 1.04](https://bulma.io/documentation/elements/button/#styles)
 - [htmx 2.0.8](https://htmx.org/docs/)
 - [alpine.js 3.15.8](https://alpinejs.dev/start-here)
 - [alpine-ajax 0.12.7](https://alpine-ajax.js.org/reference/)
